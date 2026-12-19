@@ -1,0 +1,1086 @@
+{
+ "orig": {
+  "front": {
+   "window": 0.8338983050847457,
+   "sign": 0.7433155080213903,
+   "video": 0.9,
+   "n_windows": 295,
+   "n_rest_windows": 108,
+   "n_clips": 10,
+   "confusion": [
+    [
+     25,
+     2,
+     0,
+     4,
+     0,
+     2
+    ],
+    [
+     3,
+     13,
+     11,
+     8,
+     2,
+     3
+    ],
+    [
+     0,
+     0,
+     27,
+     12,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     38,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     36,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     107
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_front",
+     "true": "dontknow",
+     "pred": "dontknow"
+    },
+    {
+     "name": "dontknow_me_front",
+     "true": "dontknow",
+     "pred": "dislike"
+    },
+    {
+     "name": "good_A_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_front",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "left": {
+   "window": 0.6666666666666666,
+   "sign": 0.6,
+   "video": 0.5,
+   "n_windows": 57,
+   "n_rest_windows": 12,
+   "n_clips": 10,
+   "confusion": [
+    [
+     5,
+     0,
+     0,
+     2,
+     3,
+     1
+    ],
+    [
+     0,
+     0,
+     3,
+     2,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     8,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     10,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     11
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "know_me_left",
+     "true": "know",
+     "pred": "dislike"
+    },
+    {
+     "name": "dontknow_A_left",
+     "true": "dontknow",
+     "pred": "thanks"
+    },
+    {
+     "name": "dontknow_me_left",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "good_A_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_left",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_left",
+     "true": "dislike",
+     "pred": "good"
+    },
+    {
+     "name": "thanks_A_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_left",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "right": {
+   "window": 0.7272727272727273,
+   "sign": 0.625,
+   "video": 0.6,
+   "n_windows": 55,
+   "n_rest_windows": 15,
+   "n_clips": 10,
+   "confusion": [
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     3,
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     0,
+     1,
+     7,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     9,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     7,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_right",
+     "true": "dontknow",
+     "pred": "rest"
+    },
+    {
+     "name": "dontknow_me_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "good_A_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "good_me_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_right",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_right",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "all": {
+   "window": 0.7960687960687961,
+   "sign": 0.7022058823529411,
+   "video": 0.6666666666666666,
+   "n_windows": 407,
+   "n_rest_windows": 135,
+   "n_clips": 30,
+   "confusion": [
+    [
+     35,
+     2,
+     0,
+     6,
+     3,
+     3
+    ],
+    [
+     5,
+     16,
+     14,
+     10,
+     6,
+     5
+    ],
+    [
+     0,
+     0,
+     36,
+     19,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     3,
+     51,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     53,
+     1
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     1,
+     133
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_A_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "know_A_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_left",
+     "true": "know",
+     "pred": "dislike"
+    },
+    {
+     "name": "know_me_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_front",
+     "true": "dontknow",
+     "pred": "dontknow"
+    },
+    {
+     "name": "dontknow_A_left",
+     "true": "dontknow",
+     "pred": "thanks"
+    },
+    {
+     "name": "dontknow_A_right",
+     "true": "dontknow",
+     "pred": "rest"
+    },
+    {
+     "name": "dontknow_me_front",
+     "true": "dontknow",
+     "pred": "dislike"
+    },
+    {
+     "name": "dontknow_me_left",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "dontknow_me_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "good_A_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_A_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_A_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "good_me_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_left",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_left",
+     "true": "dislike",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_me_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_A_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_A_right",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_right",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  }
+ },
+ "crop": {
+  "front": {
+   "window": 0.5288135593220339,
+   "sign": 0.65625,
+   "video": 0.8,
+   "n_windows": 295,
+   "n_rest_windows": 103,
+   "n_clips": 10,
+   "confusion": [
+    [
+     27,
+     0,
+     2,
+     4,
+     0,
+     0
+    ],
+    [
+     11,
+     6,
+     13,
+     5,
+     4,
+     0
+    ],
+    [
+     3,
+     0,
+     27,
+     10,
+     0,
+     2
+    ],
+    [
+     3,
+     0,
+     3,
+     33,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     2,
+     33,
+     3
+    ],
+    [
+     48,
+     0,
+     0,
+     15,
+     10,
+     30
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_front",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "dontknow_me_front",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "good_A_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_front",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "left": {
+   "window": 0.5263157894736842,
+   "sign": 0.4897959183673469,
+   "video": 0.5,
+   "n_windows": 57,
+   "n_rest_windows": 8,
+   "n_clips": 10,
+   "confusion": [
+    [
+     4,
+     0,
+     0,
+     1,
+     7,
+     0
+    ],
+    [
+     0,
+     0,
+     6,
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     8,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     3,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     9,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     6
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "know_me_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "dontknow_A_left",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "dontknow_me_left",
+     "true": "dontknow",
+     "pred": "rest"
+    },
+    {
+     "name": "good_A_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_left",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_left",
+     "true": "dislike",
+     "pred": "good"
+    },
+    {
+     "name": "thanks_A_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_left",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "right": {
+   "window": 0.7636363636363637,
+   "sign": 0.675,
+   "video": 0.7,
+   "n_windows": 55,
+   "n_rest_windows": 15,
+   "n_clips": 10,
+   "confusion": [
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     3,
+     5,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     9,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     8,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     15
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_me_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "good_A_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "good_me_right",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_right",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_right",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  },
+  "all": {
+   "window": 0.5601965601965602,
+   "sign": 0.6298932384341637,
+   "video": 0.6666666666666666,
+   "n_windows": 407,
+   "n_rest_windows": 126,
+   "n_clips": 30,
+   "confusion": [
+    [
+     36,
+     0,
+     2,
+     5,
+     7,
+     0
+    ],
+    [
+     17,
+     8,
+     19,
+     5,
+     7,
+     2
+    ],
+    [
+     3,
+     1,
+     38,
+     15,
+     0,
+     2
+    ],
+    [
+     4,
+     0,
+     6,
+     45,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     2,
+     50,
+     5
+    ],
+    [
+     48,
+     0,
+     0,
+     15,
+     12,
+     51
+    ]
+   ],
+   "clips": [
+    {
+     "name": "know_A_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_A_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "know_A_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_front",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "know_me_left",
+     "true": "know",
+     "pred": "thanks"
+    },
+    {
+     "name": "know_me_right",
+     "true": "know",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_A_front",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "dontknow_A_left",
+     "true": "dontknow",
+     "pred": "good"
+    },
+    {
+     "name": "dontknow_A_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_me_front",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "dontknow_me_left",
+     "true": "dontknow",
+     "pred": "rest"
+    },
+    {
+     "name": "dontknow_me_right",
+     "true": "dontknow",
+     "pred": "know"
+    },
+    {
+     "name": "good_A_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_A_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_A_right",
+     "true": "good",
+     "pred": "dislike"
+    },
+    {
+     "name": "good_me_front",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_left",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "good_me_right",
+     "true": "good",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_A_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_left",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_A_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_front",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "dislike_me_left",
+     "true": "dislike",
+     "pred": "good"
+    },
+    {
+     "name": "dislike_me_right",
+     "true": "dislike",
+     "pred": "dislike"
+    },
+    {
+     "name": "thanks_A_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_A_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_A_right",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_front",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_left",
+     "true": "thanks",
+     "pred": "thanks"
+    },
+    {
+     "name": "thanks_me_right",
+     "true": "thanks",
+     "pred": "thanks"
+    }
+   ]
+  }
+ }
+}

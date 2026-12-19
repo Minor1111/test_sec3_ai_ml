@@ -1,0 +1,33 @@
+{
+  "_설명": "f1_segment_takes.py 가 찾은 반복 번호(data/final/track/<take>_reps.json 의 순서, 0부터)로 단어 구간을 정한 표. 반복마다 동작 프레임을 눈으로 확인해서 정함. [처음, 끝] 은 양끝 포함. seconds 로 적은 것은 초 단위 구간. 10회보다 많으면 다시 한 것으로 보고 마지막 10회만 씀. non_sign 은 수어가 아닌 동작(팔 뻗기, 머리 만지기 등)이라 rest 데이터로 씀. no_rest_seconds 는 손을 안 내리고 수어를 이어 하던 구간이라 쉬는 동작으로 쓰지 않음.",
+  "me_front": {
+    "know": [0, 9], "dontknow": [10, 19], "good": [20, 29], "dislike": [30, 39], "thanks": [40, 49],
+    "non_sign": []
+  },
+  "me_left": {
+    "know": [2, 11], "dontknow": [12, 21], "good": [22, 31], "dislike": [32, 41], "thanks": [42, 51],
+    "non_sign": [0, 1]
+  },
+  "me_right": {
+    "know": [0, 9], "dontknow": [11, 20], "good": [21, 30], "dislike": [31, 40], "thanks": [42, 51],
+    "non_sign": []
+  },
+  "A_front": {
+    "know": [1, 10], "dontknow": [12, 21], "good": [22, 31], "dislike": [32, 41], "thanks": [43, 51],
+    "non_sign": [11, 42]
+  },
+  "A_left": {
+    "_메모": "앞부분 2~56초는 손을 내리지 않고 이어서 해서 알다/모르다 경계가 불분명 -> 알다는 이 영상에서 제외. 58~88초가 손을 제대로 내리고 다시 한 모르다 10회.",
+    "know": null,
+    "dontknow": {"seconds": [57.5, 88.5]},
+    "good": [35, 44], "dislike": [46, 54], "thanks": [55, 64],
+    "non_sign": [45, 65],
+    "no_rest_seconds": [[0, 57.5]]
+  },
+  "A_right": {
+    "_메모": "0~2번(2~10초)은 알다 첫 시도, 3~14번이 다시 한 알다 -> 마지막 10회(5~14) 사용",
+    "know": [5, 14], "dontknow": [15, 24], "good": [25, 34], "dislike": [36, 44], "thanks": [45, 54],
+    "non_sign": [35],
+    "no_rest_seconds": [[0, 11.0]]
+  }
+}

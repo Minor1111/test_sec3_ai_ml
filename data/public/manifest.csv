@@ -1,0 +1,55 @@
+name,class,signer,source,file,url,start_s,end_s,src_fps,mirrored,crop,frames
+know_know01,know,S1 한국수어사전 수어자,국립국어원 한국수어사전,know/know01.mp4,https://sldict.korean.go.kr,0.00,3.67,30.00,0,,110
+know_Know02,know,S1 한국수어사전 수어자,국립국어원 한국수어사전,know/Know02.mp4,https://sldict.korean.go.kr,0.00,4.13,30.00,0,,124
+know_know03,know,S2 웅쌤,YouTube 웅쌤,know/know03.mp4,https://www.youtube.com/watch?v=WEdxOrABT3E,0.00,10.17,30.00,1,,305
+know_know04,know,S3 수화통역사조상욱,YouTube 수화통역사조상욱,know/know04.mp4,https://www.youtube.com/watch?v=jPhoodbbESA,0.00,3.20,30.00,1,,96
+dontknow_don't_know01,dontknow,S1 한국수어사전 수어자,국립국어원 한국수어사전,dontknow/don't know01.mp4,https://sldict.korean.go.kr,0.00,3.60,30.00,0,,108
+dontknow_don't_know02,dontknow,S1 한국수어사전 수어자,국립국어원 한국수어사전,dontknow/don't know02.mp4,https://sldict.korean.go.kr,0.00,3.57,30.00,0,,107
+dontknow_don't_know03,dontknow,S2 웅쌤,YouTube 웅쌤,dontknow/don't know03.mp4,https://www.youtube.com/watch?v=WEdxOrABT3E,0.00,14.93,30.00,1,,448
+dontknow_don't_know04,dontknow,S3 수화통역사조상욱,YouTube 수화통역사조상욱,dontknow/don't know04.mp4,https://www.youtube.com/watch?v=jPhoodbbESA,0.00,2.27,30.00,1,,68
+good_like01,good,S1 한국수어사전 수어자,국립국어원 한국수어사전,like/like01.mp4,https://sldict.korean.go.kr,0.00,4.23,30.00,0,,127
+good_like02,good,S1 한국수어사전 수어자,국립국어원 한국수어사전,like/like02.mp4,https://sldict.korean.go.kr,0.00,4.23,30.00,0,,127
+good_like03,good,S2 웅쌤,YouTube 웅쌤,like/like03.mp4,https://www.youtube.com/watch?v=WEdxOrABT3E,0.00,11.70,30.00,1,,351
+good_like04,good,S3 수화통역사조상욱,YouTube 수화통역사조상욱,like/like04.mp4,https://www.youtube.com/watch?v=jPhoodbbESA,0.00,3.63,30.00,1,,109
+good_like05,good,S4 더드림수화,YouTube 더드림수화,like/like05.mp4,https://www.youtube.com/watch?v=98ACcDRLHx0,0.00,1.50,30.00,0,,45
+good_like06,good,S5 하이루비,YouTube 하이루비 HiRuby,like/like06.mp4,https://www.youtube.com/watch?v=3esOubx5l4U,0.00,11.00,30.00,1,,330
+good_like07,good,S6 유손생,YouTube 유손생 (쇼츠),like/like07.mp4,https://www.youtube.com/shorts/eDTlS5EdykE,0.00,4.90,30.00,1,,147
+dislike_dislike01,dislike,S1 한국수어사전 수어자,국립국어원 한국수어사전,dislike/dislike01.mp4,https://sldict.korean.go.kr,0.00,4.00,30.00,0,,120
+dislike_dislike02,dislike,S1 한국수어사전 수어자,국립국어원 한국수어사전,dislike/dislike02.mp4,https://sldict.korean.go.kr,0.00,6.23,30.00,0,,187
+dislike_dislike03,dislike,S2 웅쌤,YouTube 웅쌤,dislike/dislike03.mp4,https://www.youtube.com/watch?v=WEdxOrABT3E,0.00,6.17,30.00,1,,185
+dislike_dislike04,dislike,S3 수화통역사조상욱,YouTube 수화통역사조상욱,dislike/dislike04.mp4,https://www.youtube.com/watch?v=jPhoodbbESA,0.00,3.77,30.00,1,,113
+dislike_dislike05,dislike,S4 더드림수화,YouTube 더드림수화,dislike/dislike05.mp4,https://www.youtube.com/watch?v=98ACcDRLHx0,0.00,2.27,30.00,0,,68
+dislike_dislike06,dislike,S5 하이루비,YouTube 하이루비 HiRuby,dislike/dislike06.mp4,https://www.youtube.com/watch?v=3esOubx5l4U,0.00,6.97,30.00,1,,209
+dislike_dislike07,dislike,S6 유손생,YouTube 유손생 (쇼츠),dislike/dislike07.mp4,https://www.youtube.com/shorts/eDTlS5EdykE,0.00,3.97,30.00,1,,119
+thanks_thank_you01,thanks,S1 한국수어사전 수어자,국립국어원 한국수어사전,thank you/thank you01.mp4,https://sldict.korean.go.kr,0.00,3.97,30.00,0,,119
+thanks_thank_you02,thanks,S1 한국수어사전 수어자,국립국어원 한국수어사전,thank you/thank you02.mp4,https://sldict.korean.go.kr,0.00,5.80,30.00,0,,174
+thanks_thank_you03,thanks,S3 수화통역사조상욱,YouTube 수화통역사조상욱,thank you/thank you03.mp4,https://www.youtube.com/watch?v=jPhoodbbESA,0.00,5.20,30.00,1,,156
+thanks_thank_you04,thanks,S5 하이루비,YouTube 하이루비 HiRuby,thank you/thank you04.mp4,https://www.youtube.com/watch?v=3esOubx5l4U,0.00,3.60,30.00,1,,108
+thanks_thank_you05,thanks,S7 대한민국정부 수어자,YouTube 수어로 보는 대한민국정부 (쇼츠),thank you/thank you05.mp4,https://www.youtube.com/shorts/2gfqfb0nGHY,0.00,6.80,30.00,0,,204
+thanks_thank_you06,thanks,S6 유손생,YouTube 유손생 (쇼츠),thank you/thank you06.mp4,https://www.youtube.com/shorts/G3csBbw_j60,0.00,9.70,30.00,1,,291
+thanks_thank_you07,thanks,S4 더드림수화,YouTube 더드림수화,thank you/thank you07.mp4,https://www.youtube.com/shorts/KPJXjBPidto,0.00,2.03,30.00,0,,61
+know_know05,know,S8,유튜브 수어로 보는 대한민국정부 쇼츠,know/know05.mp4,https://www.youtube.com/shorts/q6uIaw7BsUc,0.00,4.23,30.00,0,0.42 0.675 0.22 1,127
+know_know06_1,know,S9,유튜브 강원특별자치도농아인협회 2019 톡톡수어 #4,know/know06.mp4,https://www.youtube.com/watch?v=Nq3Ar8NqDzs,0.00,4.80,30.00,0,,144
+know_know06_2,know,S9,유튜브 강원특별자치도농아인협회 2019 톡톡수어 #4,know/know06.mp4,https://www.youtube.com/watch?v=Nq3Ar8NqDzs,4.90,8.13,30.00,0,0 0.5 0 1,97
+know_know07,know,S10,유튜브 당진신문 DTV 알다·모르다,know/know07.mp4,https://www.youtube.com/watch?v=wvHtFYbUXcI,0.00,1.53,30.00,0,0 0.7 0.2 0.92,46
+know_know08,know,S11,유튜브 손사탕 매일1분수어 알다,know/know08.mp4,https://www.youtube.com/shorts/uI9iA2iUdYw,0.00,11.50,30.00,0,0.42 0.675 0.22 1,345
+dontknow_don't_know05,dontknow,S8,유튜브 수어로 보는 대한민국정부 쇼츠,dontknow/don't know05.mp4,https://www.youtube.com/shorts/q6uIaw7BsUc,0.00,7.67,30.00,0,0.42 0.675 0.22 1,230
+dontknow_don't_know06_1,dontknow,S9,유튜브 강원특별자치도농아인협회 2019 톡톡수어 #4,dontknow/don't know06.mp4,https://www.youtube.com/watch?v=Nq3Ar8NqDzs,0.00,2.80,30.00,0,,84
+dontknow_don't_know06_2,dontknow,S9,유튜브 강원특별자치도농아인협회 2019 톡톡수어 #4,dontknow/don't know06.mp4,https://www.youtube.com/watch?v=Nq3Ar8NqDzs,2.90,7.00,30.00,0,0 0.5 0 1,123
+dontknow_don't_know07,dontknow,S10,유튜브 당진신문 DTV 알다·모르다,dontknow/don't know07.mp4,https://www.youtube.com/watch?v=wvHtFYbUXcI,0.00,1.70,30.00,0,0 0.7 0.2 0.92,51
+dontknow_don't_know08,dontknow,S11,유튜브 손사탕 매일1분수어 모르다,dontknow/don't know08.mp4,https://www.youtube.com/shorts/TDOtMSzdfGs,0.00,13.17,30.00,0,0.42 0.675 0.22 1,395
+rest_rest01,rest,R1,유튜브 유손생 수어쉬워 1강,rest/rest01.mp4,https://www.youtube.com/watch?v=28kn2IQEWRk,0.00,10.23,30.00,0,,307
+rest_rest02,rest,R2,유튜브 손사탕 수어교실 3과,rest/rest02.mp4,https://www.youtube.com/watch?v=4jjddMdBAYo,0.00,8.60,30.00,0,,258
+rest_rest03_1,rest,R3,유튜브 DDP SEOUL Spectrum of Seating (송봉규),rest/rest03.mp4,https://www.youtube.com/watch?v=V0GUU7fNoTQ,0.00,2.50,30.00,0,0 0.7 0.22 0.92,75
+rest_rest03_2,rest,R3,유튜브 DDP SEOUL Spectrum of Seating (송봉규),rest/rest03.mp4,https://www.youtube.com/watch?v=V0GUU7fNoTQ,2.60,3.93,30.00,0,,40
+rest_rest04_1,rest,R4,유튜브 DDP SEOUL Spectrum of Seating (소동호),rest/rest04.mp4,https://www.youtube.com/watch?v=vG-Mp4QOdP0,0.00,1.80,30.00,0,,54
+rest_rest04_2,rest,R4,유튜브 DDP SEOUL Spectrum of Seating (소동호),rest/rest04.mp4,https://www.youtube.com/watch?v=vG-Mp4QOdP0,2.20,7.70,30.00,0,,165
+rest_rest04_3,rest,R4,유튜브 DDP SEOUL Spectrum of Seating (소동호),rest/rest04.mp4,https://www.youtube.com/watch?v=vG-Mp4QOdP0,8.10,17.13,30.00,0,,271
+rest_rest05_1,rest,R5,유튜브 KBS Kpop 더 시즌즈 성시경의 고막남친,rest/rest05.mp4,https://www.youtube.com/watch?v=Po3AfEKOmHE,0.00,2.73,30.00,0,0.3 0.48 0.3 0.9,82
+rest_rest05_2,rest,R6,유튜브 KBS Kpop 더 시즌즈 성시경의 고막남친,rest/rest05.mp4,https://www.youtube.com/watch?v=Po3AfEKOmHE,0.00,2.73,30.00,0,0.48 0.68 0.3 0.9,82
+rest_rest06_1,rest,R7,유튜브 이지금 아이유의 팔레트 Ep.25,rest/rest06.mp4,https://www.youtube.com/watch?v=jjeGH2df_qw,0.00,4.07,30.00,0,0.08 0.5 0 1,122
+rest_rest06_2,rest,R8,유튜브 이지금 아이유의 팔레트 Ep.25,rest/rest06.mp4,https://www.youtube.com/watch?v=jjeGH2df_qw,0.00,4.07,30.00,0,0.5 1 0 1,122
+rest_rest07_1,rest,R7,유튜브 이지금 아이유의 팔레트 Ep.18-1,rest/rest07.mp4,https://www.youtube.com/watch?v=Noku6OCqyeo,0.00,3.07,30.00,0,0 0.5 0 1,92
+rest_rest07_2,rest,R9,유튜브 이지금 아이유의 팔레트 Ep.18-1,rest/rest07.mp4,https://www.youtube.com/watch?v=Noku6OCqyeo,0.00,3.07,30.00,0,0.5 1 0 1,92
+rest_rest08_1,rest,R10,유튜브 이지금 아이유의 팔레트 Ep.9,rest/rest08.mp4,https://www.youtube.com/watch?v=mrBwXXj0p34,0.00,2.57,30.00,0,0.1 0.5 0 1,77
+rest_rest08_2,rest,R11,유튜브 이지금 아이유의 팔레트 Ep.9,rest/rest08.mp4,https://www.youtube.com/watch?v=mrBwXXj0p34,0.00,2.57,30.00,0,0.5 0.88 0 1,77
