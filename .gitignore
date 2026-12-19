@@ -1,0 +1,28 @@
+# YouTube 로그인 쿠키 (절대 올리지 않음)
+cookies.txt
+
+# 원본 영상은 올리지 않음 (강의 규칙: 키포인트 파일만 업로드)
+data/raw_videos/
+data/my_videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# 파이널에 쓰지 않는 REDRED 댄스 데이터 (로컬에만 보관)
+data/processed/
+data/raw_keypoints/*.npz
+
+# Python
+__pycache__/
+*.pyc
+
+# 에디터 / OS
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# 평가 특징 캐시 (f6_experiments.py 가 다시 만듦)
+data/final/cache/

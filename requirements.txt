@@ -1,0 +1,12 @@
+# Python 3.10 (테스트한 환경: 3.10.21, Windows 11, CPU)
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
+pillow==12.3.0
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.3
+torch==2.14.1
+# p1_2_post_processing.py 가 utils/viser_test.py 를 import 하므로 필요 (3D 재생 뷰어)
+viser==1.1.1
