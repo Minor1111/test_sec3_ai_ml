@@ -20,6 +20,8 @@
 ## 1. 설치 (Python 3.10)
 
 ```bash
+git clone https://github.com/Minor1111/test_sec3_ai_ml.git
+cd test_sec3_ai_ml/final_project_github
 conda create -n ai_ml_final python=3.10
 conda activate ai_ml_final
 pip install -r requirements.txt
